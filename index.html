@@ -1,0 +1,58 @@
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" id="webIcon" href="https://raw.githubusercontent.com/2009t-rex/Obrazy/refs/heads/main/DoomIcon/DoomF.webp" type="image/x-icon">
+    <title id="webTitle">Mini edytor zdjęć</title>
+</head>
+<body>
+    <div class="container">
+        <div class="menu">
+            <button id="wczytaj">Wczytaj zdjęcie</button>
+            <button id="zapisz">Zapisz zdjęcie</button>
+        </div>
+        <img alt="Miejsce na zdjęcie">
+        <canvas id="canvas" width="4096" height="2048"></canvas>
+        <div class="changeMenu">
+            <div class="podChangeMenu">
+                <input type="range" id="rBlur" value="0" min="0" max="10">
+                <label for="rBlur">Ilość zablurowania (px): 0</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rBrightness" value="100" min="0" max="100">
+                <label for="rBrightness">Poziom jasności (%): 100</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rContrast" value="100" min="0" max="100">
+                <label for="rContrast">Kontrast (%): 100</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rGrayscale" value="0" min="0" max="100">
+                <label for="rGrayscale">Poziom szarości (%): 0</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rHueRotate" value="0" min="0" max="360">
+                <label for="rHueRotate">Obrót odcieniu (°): 0</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rInvert" value="0" min="0" max="100">
+                <label for="rInvert">Obrócenie koloru (%): 0</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rOpacity" value="100" min="0" max="100">
+                <label for="rOpacity">Widoczność (%): 100</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rSaturate" value="100" min="0" max="200">
+                <label for="rSaturate">Saturacja (%): 100</label>
+            </div>
+            <div class="podChangeMenu">
+                <input type="range" id="rSepia" value="0" min="0" max="100">
+                <label for="rSepia">Sepia (%): 0</label>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
